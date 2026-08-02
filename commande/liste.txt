@@ -1,0 +1,19 @@
+commandeShell.cpp
+commandeShell.h
+ekenay
+lisitra
+liste.txt
+main.cpp
+matesa
+misyHoe
+tahiry
+total 156
+-rw-rw-r-- 1 sedera sedera   386 Jun 23 09:03 commandeShell.cpp
+-rw-rw-r-- 1 sedera sedera   241 Jun 23 09:04 commandeShell.h
+-rwxrwxr-x 1 sedera sedera 25616 Jun 23 09:48 ekenay
+-rwxrwxr-x 1 sedera sedera 25184 Jun 23 09:04 lisitra
+-rw-rw-r-- 1 sedera sedera    90 Jun 23 10:12 liste.txt
+-rw-rw-r-- 1 sedera sedera   318 Jun 23 10:05 main.cpp
+-rwxrwxr-x 1 sedera sedera 25184 Jun 23 09:42 matesa
+-rwxrwxr-x 1 sedera sedera 25184 Jun 23 09:40 misyHoe
+-rwxrwxr-x 1 sedera sedera 25184 Jun 23 09:34 tahiry
